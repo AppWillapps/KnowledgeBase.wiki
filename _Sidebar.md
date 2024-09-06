@@ -4,4 +4,4 @@
 
 **Analytics**
 
-*[IronSource и MMP Firebase](https://github.com/DenNagorniy/KnowledgeBase/wiki/IronSource-%D0%B8-MMP-Firebase)
+* [IronSource и MMP Firebase](https://github.com/DenNagorniy/KnowledgeBase/wiki/IronSource-%D0%B8-MMP-Firebase)
