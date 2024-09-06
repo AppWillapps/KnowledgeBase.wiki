@@ -7,21 +7,25 @@
 
 Подключите **Ads Mediation** из **Package Manager** в разделе **Unity Registry.**
 
-**![][image1]**  
-**![][image2]**  
-**![][image3]**
+![image1](https://github.com/user-attachments/assets/a751367c-b466-42a3-b066-09bacef0e32d)
+![image2](https://github.com/user-attachments/assets/05c573ad-fcbf-4a31-a553-dd6847e08980)
+![image3](https://github.com/user-attachments/assets/98682a2a-3cb3-40bd-a714-69ad49b3b4f6)
+
 
 Если ваш проект не подключен к сервисам Unity, то нужно будет перейти в **Project Settings** и выбрать **организацию**. Если у вас **нет организации**, [создайте её тут](https://id.unity.com/).
 
-**![][image4]**
+![image4](https://github.com/user-attachments/assets/de073185-f1c6-4e8b-8174-d1c932d5bc43)
+
 
 После подключения проекта к сервисам не забываем ответить на вопрос **Ориентирована ли ваша игра преимущественно на детей меньше 13 лет.**
 
-![][image5]
+![image5](https://github.com/user-attachments/assets/d13e68b3-7831-472d-8fc0-9b51bfefce46)
+
 
 Далее перейдите в **Ads Mediation \-\> Network Manager**. Откроется окно с рекламами сетками. Установите сети в соответствии с скриншотом ниже:
 
-![][image6]
+![image6](https://github.com/user-attachments/assets/697c9c02-c97f-47f5-9164-f4cf2738433c)
+
 
 Откройте в меню **Assets \-\> External Dependency Manager \-\> Android resolver \-\> Delete Resolved Libraries**, после чего в этом же меню **Force Resolve.**
 
@@ -37,8 +41,9 @@
 Добавьте их в соответствии с скриншотами ниже.  
 ⚠️ Не забудьте поставить галочки **Enable Ironsource SDK Init API** и **Enable Admob\!**
 
-**![][image7]**  
-**![][image8]**
+![image7](https://github.com/user-attachments/assets/28b0fd2d-1633-4e73-a6bd-5a491d3dc254)
+![image8](https://github.com/user-attachments/assets/97711961-5c42-449d-ab61-b7767ced7a09)
+
 
 # **Подключение MMP Firebase**
 
@@ -53,7 +58,7 @@
 Создайте пустой **Game Object** на сцене, назовите его “**AdsMediation**”.  
 Создайте новый скрипт “**AdsMediation**”.
 
-![][image9]
+![image9](https://github.com/user-attachments/assets/3421e0c0-db28-4b11-a677-e3ce4f7f2e97)
 
 Вы можете использовать следующий пример скрипта:  
 В данном скрипте есть метод **DontDestroyOnLoad**, поэтому достаточно будет расположить его в меню и при загрузке других сцен объект “**AdsMediation**” не будет разрушаться.  
@@ -339,10 +344,14 @@ public class TestAdsShow : MonoBehaviour
 Для теста рекламы желательно включить тестовый режим.  
 Зайдите в личный кабинет IronSource и откройте пункт [**SDK networks**](https://platform.ironsrc.com/partners/next/mediation/setup).  
 В списке рекламных сетей находим **IronSource**, нажимаем на редактирование (карандаш)  
-![][image10]  
+ 
+<img width="690" alt="image10" src="https://github.com/user-attachments/assets/11a7a948-27c4-40d7-81e6-60a4cf5caf95">
+
 В открывшимся окне активируем **Test Mode** для **нужных вам типов рекламы**  
 Вкладки с ними показаны ниже на скриншоте: Rewarded Video / Interstitial / Banner  
-![][image11]
+
+<img width="816" alt="image11" src="https://github.com/user-attachments/assets/c39327a7-22b9-437e-8d1a-fb38cd37af95">
+
 
 # **Настройка Google Play / App Store\***
 
@@ -350,9 +359,9 @@ public class TestAdsShow : MonoBehaviour
 
 **⚠️ Это нужно чтобы реклама показывалась без ограничений (если интересно, гуглите app ads.txt)**
 
-![][image12]
+![image12](https://github.com/user-attachments/assets/5bdd1be3-c553-4d73-9994-f491d5d00aa6)
 
-![][image13]
+![image13](https://github.com/user-attachments/assets/2fcc440e-e4c3-45d2-b5b9-694eae48d809)
 
 # **После выпуска в сторы\***
 
@@ -369,17 +378,21 @@ public class TestAdsShow : MonoBehaviour
 
 1\. Убедитесь что у вас используются актуальные настройки вашего редактора Unity  
 **Edit \-\> Preferences \-\> External Tools**  
- ![][image14]
+
+![image14](https://github.com/user-attachments/assets/4ce93357-2090-4b29-97b6-b9c27bcf5c31)
+
 
 Снимите галочки с каждого из параметра представленного в этом скриншоте и убедитесь что путь указанный в полях соответствует пути при активированных галочках после чего вновь активируйте галки как показано на скриншоте .
 
 2\. Перепроверьте установлен ли **Android Build Support** и **IOS Build Support** в **Unity Hub**.  
-![][image15]  
-![][image16]
+
+![image15](https://github.com/user-attachments/assets/47a82874-ed4a-4586-adae-5625416888bb)
+![image16](https://github.com/user-attachments/assets/54715585-f103-484c-bc81-786b63f5eac8)
 
 3\. Установите параметр **Minimum API Level** **API level 22**.  
 Установите параметр **Target API Level** не ниже **API level 33\.**  
-![][image17]
+
+![image17](https://github.com/user-attachments/assets/5dff470a-7793-4f5f-aeb7-c3e1e4aaa00b)
 
 4\. При отладке подключите ваше устройство к **Unity**. Используйте **Android Logcat** для отладки работы вашего приложения.
 
