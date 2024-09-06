@@ -59,7 +59,8 @@
 В данном скрипте есть метод **DontDestroyOnLoad**, поэтому достаточно будет расположить его в меню и при загрузке других сцен объект “**AdsMediation**” не будет разрушаться.  
 ⚠️ Если вы не используете MMP Firebase, удалите упоминания о нём из кода.
 
-'''| using Firebase.Analytics;
+```
+using Firebase.Analytics;
 using UnityEngine;
 
 public class AdsMediation : MonoBehaviour
@@ -296,14 +297,16 @@ public class AdsMediation : MonoBehaviour
         if (\!IronSource.Agent.isInterstitialReady())
             IronSource.Agent.loadInterstitial();
     }
-}''' |
+}
+```
 | :---- |
 
 Данное решение представлено для ознакомления вы можете использовать свой код или менять этот скрипт в соответствие с вашими ожиданиями 
 
 Теперь вы можете вызывать методы для отображения рекламы из скрипта представленного выше, достаточно обратиться к классу **AdsMediation** и выбрать нужный вам метод, например так:
 
-|  using UnityEngine;
+```
+using UnityEngine;
 
 public class TestAdsShow : MonoBehaviour
 {
@@ -316,8 +319,8 @@ public class TestAdsShow : MonoBehaviour
     {
         AdsMediation.Instance.ShowInterstitialAd();
     }
-} |
-| :---- |
+}
+```
 
 ✅ Теперь вы можете разместить и вызывать методы этого скрипта на любой из **Button** на вашем Canvas и протестировать работу вашей рекламной медиации.  
 ⚠️ В редакторе **Unity** реклама **отображена не будет**, используйте **Debug.Log()**; для отслеживания статуса рекламных объявленийю.  
