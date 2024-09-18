@@ -4,6 +4,7 @@
 * [AppLovin и MMP Firebase](https://github.com/AppWillapps/KnowledgeBase/wiki/Applovin-%D0%B8-MMP-Firebase)
 * [InApp в Unity](https://github.com/AppWillapps/KnowledgeBase/wiki/InApp-%D0%B2-Unity)
 * [Adjust](https://github.com/AppWillapps/KnowledgeBase/wiki/Adjust)
+* [Yookassa](https://github.com/AppWillapps/KnowledgeBase/wiki/Yookassa)
 
 **Analytics**
 * [Firebase SDK](https://github.com/AppWillapps/KnowledgeBase/wiki/Firebase-SDK)
