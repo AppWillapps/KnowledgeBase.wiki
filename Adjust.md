@@ -67,3 +67,15 @@ Adjust поддерживает отслеживание удалений **то
 3. Интегрируйте передачу рекламного ревенью из **[IronSource](https://appmetrica.yandex.com/docs/en/data-collection/about-adrevenue) в [Appmetrica](https://appmetrica.yandex.com/docs/en/data-collection/about-adrevenue)** 
 
 ✅ Поздравляем\! Интеграция IronSource завершена :)
+
+Пример реализации:
+![image_2024-09-11_16-52-33](https://github.com/user-attachments/assets/3bccc698-91fb-4e97-97de-57bf889bc96c)
+
+Проверка валидации:
+![photo_2024-09-14_10-25-25](https://github.com/user-attachments/assets/e8955d0c-3f46-4c9f-bedd-8997ca295d5d)
+
+Бывает, что пурчи трекаются в аджаст, но по статусам валидации нули. Это говорит, о том, что валидация не работает и аджаст трекает все подряд.
+
+![photo_2024-09-14_10-27-17](https://github.com/user-attachments/assets/b9d219af-a41f-47e7-977f-6dd1fd780e34)
+
+Пример. Тут валидация не правильно реализована и не отрабатывает.
