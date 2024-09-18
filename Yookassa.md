@@ -1,4 +1,4 @@
-[Yookassa integration Files Download](https://drive.google.com/file/d/15vv9vuKy2nM6cQ8Ze80-xxzAzYf3okOF/view?usp=sharing)
+[Yookassa integration files download](https://drive.google.com/file/d/15vv9vuKy2nM6cQ8Ze80-xxzAzYf3okOF/view?usp=sharing)
 
 Интеграция платежей через сервис Юкасса
 Взаимодействие с серверами Юкассы происходит через наш сервер на RU VDS. Магазин
