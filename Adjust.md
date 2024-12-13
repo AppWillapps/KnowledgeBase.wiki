@@ -50,7 +50,7 @@ Adjust поддерживает отслеживание удалений **то
 12. Подключите [Purchase Verification](https://drive.google.com/file/d/1p81dDJWG2wJyx\_1JcGvG7xs6Z3NomQtg/view) в SDK  
 **⚠️ОБНОВЛЕНО**
 ДЛЯ V5:
-    Используйте [методы верификации покупок](https://dev.adjust.com/en/sdk/unity/features/purchase-verification) для App Store и Google Play
+    Используйте [методы верификации покупок](https://dev.adjust.com/en/sdk/unity/features/purchase-verification) для App Store и Google Play.
 13. Во избежание дубликации платежей добавьте [setTransactionId](https://help.adjust.com/en/article/adjustevent-class-unity-sdk\#settransactionid) в код  
 14. Добавьте [бекграунд трекинг](https://help.adjust.com/en/article/background-measurement-unity-sdk) в код  
 15. Если в вашем проекте используется **AppMetrica для аналитики** то нужно прокидывать **In-App Revenue и Ad Revenue** согласно [данной инструкции](https://appmetrica.yandex.com/docs/en/data-collection/about-adrevenue)
