@@ -3,7 +3,7 @@
 
 1. Добавьте **[SDK Adjust](https://github.com/adjust/unity_sdk/releases)** в ваш Unity проект. Настройте [инициализацию Adjust SDK](https://dev.adjust.com/en/sdk/unity/#integrate-the-sdk)
 
-**ВАЖНО ⚠️** Для версий плагина выше SDK v5 следующий шаг выполнять не нужно. Библиотека SDK Signature по умолчанию включена в SDK v5.
+⚠️ Для версий плагина выше SDK v5 следующий шаг выполнять не нужно. Библиотека SDK Signature по умолчанию включена в SDK v5.
 
 2. Скачайте последнюю версию плагина [**Signature V3**](https://github.com/adjust/adjust\_signature\_sdk/releases) в ваш Unity проект.
 
