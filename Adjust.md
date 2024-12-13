@@ -1,7 +1,7 @@
 **ВАЖНО ⚠️** Перед началом интеграций **SDK Adjust** в проекте обязательно нужно полностью   
 снести **SDK Applovin** и все ее следы. В противном случае \- **могут быть ошибки\!**
 
-1. Добавьте **[SDK Adjust](https://help.adjust.com/en/article/get-started-unity-sdk)** в ваш Unity проект. Настройте [инициализацию Adjust SDK](https://dev.adjust.com/en/sdk/unity/#integrate-the-sdk)
+1. Добавьте **[SDK Adjust](https://github.com/adjust/unity_sdk/releases)** в ваш Unity проект. Настройте [инициализацию Adjust SDK](https://dev.adjust.com/en/sdk/unity/#integrate-the-sdk)
 
 **ВАЖНО ⚠️** Для версий плагина выше SDK v5 следующий шаг выполнять не нужно. Библиотека SDK Signature по умолчанию включена в SDK v5.
 
