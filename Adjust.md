@@ -1,7 +1,9 @@
 **ВАЖНО ⚠️** Перед началом интеграций **SDK Adjust** в проекте обязательно нужно полностью   
 снести **SDK Applovin** и все ее следы. В противном случае \- **могут быть ошибки\!**
 
-1. Добавьте **[SDK Adjust](https://help.adjust.com/en/article/get-started-unity-sdk)** в ваш Unity проект.  
+1. Добавьте **[SDK Adjust](https://help.adjust.com/en/article/get-started-unity-sdk)** в ваш Unity проект.
+
+**ВАЖНО ⚠️** Для версий плагина выше SDK v5 следующий шаг выполнять не нужно. Библиотека SDK Signature по умолчанию включена в SDK v5.
 2. Скачайте последнюю версию плагина [**Signature V3**](https://github.com/adjust/adjust\_signature\_sdk/releases) в ваш Unity проект.
 
 **Для Android:**   
@@ -39,16 +41,18 @@
 Adjust поддерживает отслеживание удалений **только для Android**.   
 Отслеживание удаления на устройствах iOS15+ может быть **ненадежным** из\-за ограничений со стороны Apple.
 
-7. Настройте **передачу рекламного ревенью в Firebase**. Для этого можно использовать [следующий код](https://firebase.google.com/docs/analytics/measure-ad-revenue?hl=ru\#unity)  
-8. Модифицируйте [файл Proguard](https://dev.adjust.com/en/sdk/unity/?version=v4\#set-up-proguard) согласно инструкции Adjust   
-9. Модифицируйте файл [Build.gradle](https://dev.adjust.com/en/sdk/unity/?version=v4\#google-play-referrer-api) согласно инструкции Adjust  
-10. Модифицируйте файл [Dependencies.xml](https://dev.adjust.com/en/sdk/unity/?version=v4\#add-google-play-services) согласно инструкции Adjust  
-11. Протестируйте интеграцию SDK. Подробно процесс тестирования описан в [данной документации](https://drive.google.com/file/d/1SBFS0EfpkMlT7aniOATO4thDAnq-CcCH/view). Используйте [консоль для тестов Adjust](https://help.adjust.com/en/article/testing-console)  
-12. Протестируйте корректно ли работает **подпись Signature V3**  
-13. Подключите [Purchase Verification](https://drive.google.com/file/d/1p81dDJWG2wJyx\_1JcGvG7xs6Z3NomQtg/view) в SDK  
-14. Во избежание дубликации платежей добавьте [setTransactionId](https://help.adjust.com/en/article/adjustevent-class-unity-sdk\#settransactionid) в код  
-15. Добавьте [бекграунд трекинг](https://help.adjust.com/en/article/background-measurement-unity-sdk) в код  
-16. Если в вашем проекте используется **AppMetrica для аналитики** то нужно прокидывать **In-App Revenue и Ad Revenue** согласно [данной инструкции](https://appmetrica.yandex.com/docs/en/data-collection/about-adrevenue)
+7. Настройте **передачу рекламного ревенью в Firebase**. Для этого можно использовать [следующий код](https://firebase.google.com/docs/analytics/measure-ad-revenue?hl=ru\#unity)
+8. Отправка рекламного дохода в [Adjust](https://dev.adjust.com/en/sdk/unity/features/ad-revenue#example)
+9. Если в проекте используется кастомный файл Proguard - модифицируйте [файл Proguard](https://dev.adjust.com/en/sdk/unity/?version=v4\#set-up-proguard) согласно инструкции Adjust   
+10. Протестируйте интеграцию SDK. Подробно процесс тестирования описан в [данной документации](https://drive.google.com/file/d/1SBFS0EfpkMlT7aniOATO4thDAnq-CcCH/view). Используйте [консоль для тестов Adjust](https://help.adjust.com/en/article/testing-console)  
+11. Протестируйте корректно ли работает **подпись Signature V3**  
+12. Подключите [Purchase Verification](https://drive.google.com/file/d/1p81dDJWG2wJyx\_1JcGvG7xs6Z3NomQtg/view) в SDK  
+**⚠️ОБНОВЛЕНО**
+ДЛЯ V5:
+    Используйте [методы верификации покупок](https://dev.adjust.com/en/sdk/unity/features/purchase-verification) для App Store и Google Play
+13. Во избежание дубликации платежей добавьте [setTransactionId](https://help.adjust.com/en/article/adjustevent-class-unity-sdk\#settransactionid) в код  
+14. Добавьте [бекграунд трекинг](https://help.adjust.com/en/article/background-measurement-unity-sdk) в код  
+15. Если в вашем проекте используется **AppMetrica для аналитики** то нужно прокидывать **In-App Revenue и Ad Revenue** согласно [данной инструкции](https://appmetrica.yandex.com/docs/en/data-collection/about-adrevenue)
 
 ✅ Поздравляем\! Adjust интегрирован :)
 
